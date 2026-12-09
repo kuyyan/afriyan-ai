@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "254262326275",
+    "project_id": "afriyan-ai",
+    "storage_bucket": "afriyan-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:254262326275:android:dea3f66f1e7ce40677ca36",
+        "android_client_info": {
+          "package_name": "com.afriyan.ai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "254262326275-cgtnvuh6s70dfdto9tk5cnppnrrqrktp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.afriyan.ai",
+            "certificate_hash": "d04a85aa08cd8db58d1b786643af061634647158"
+          }
+        },
+        {
+          "client_id": "254262326275-kivhud5etdeucejn353m5m75aibcec7i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCU10ZgQWj9f_jML68Dr0tKRbUC4eLxJZg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "254262326275-kivhud5etdeucejn353m5m75aibcec7i.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
